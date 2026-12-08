@@ -51,5 +51,16 @@
     "links": [],
     "first_seen": "2026-11-02",
     "kind": "page"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "NIST updated its page: PQC project home page",
+    "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+    "source": "NIST page-change monitor",
+    "summary": "The 'last updated' date on the PQC project home page changed from October 27, 2026 to December 4, 2026, indicating the page was recently refreshed.",
+    "why_it_matters": "",
+    "links": [],
+    "first_seen": "2026-12-08",
+    "kind": "page"
   }
 ]

@@ -1,6 +1,6 @@
 # NIST Post-Quantum Cryptography – History Map
 
-_Auto-updated weekly. Last refresh: Dec 1, 2026. Every entry links to the original NIST page and document._
+_Auto-updated weekly. Last refresh: Dec 8, 2026. Every entry links to the original NIST page and document._
 
 ## Why this matters (the problem NIST set out to solve)
 
@@ -8,7 +8,23 @@ Today's internet security (RSA, elliptic-curve crypto) relies on math problems t
 
 ## What changed this week
 
-No new NIST PQC announcements this week. Most recent item on record: **NIST updated its page: Selected algorithms (FIPS status table)** (Nov 2, 2026).
+### Dec 8, 2026 – NIST updated its page: PQC project home page
+
+The 'last updated' date on the PQC project home page changed from October 27, 2026 to December 4, 2026, indicating the page was recently refreshed.
+
+- Original: <https://csrc.nist.gov/projects/post-quantum-cryptography>
+
+### Dec 8, 2026 – NIST updated its page: Selected algorithms (FIPS status table)
+
+The 'last updated' date on the Selected Algorithms page changed from October 27, 2026 to December 04, 2026, indicating the page was recently refreshed.
+
+- Original: <https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization/selected-algorithms>
+
+### Dec 8, 2026 – NIST updated its page: PQC workshops & timeline
+
+The 'last updated' date on the PQC Workshops & Timeline page changed from October 27, 2026 to December 04, 2026, indicating the page was recently refreshed.
+
+- Original: <https://csrc.nist.gov/Projects/post-quantum-cryptography/workshops-and-timeline>
 
 ## Where things stand right now
 
@@ -189,6 +205,12 @@ Links: [NIST announcement](https://csrc.nist.gov/Projects/post-quantum-cryptogra
 The 'last updated' date on the PQC Workshops & Timeline page changed from August 05, 2026 to October 27, 2026, indicating the page was recently updated. Why it matters: This suggests NIST made some update to the workshops and timeline content in late October 2026, though the diff does not reveal what specific content changed.
 
 Links: [NIST announcement](https://csrc.nist.gov/Projects/post-quantum-cryptography/workshops-and-timeline)
+
+#### Dec 8, 2026 – NIST updated its page: PQC project home page _(auto-added)_
+
+The 'last updated' date on the PQC project home page changed from October 27, 2026 to December 4, 2026, indicating the page was recently refreshed.
+
+Links: [NIST announcement](https://csrc.nist.gov/projects/post-quantum-cryptography)
 
 ## What NIST has said is coming next
 
