@@ -62,5 +62,29 @@
     "links": [],
     "first_seen": "2026-12-08",
     "kind": "page"
+  },
+  {
+    "date": "2027-03-01",
+    "title": "Now live: 7th PQC Standardization Conference (planned spring/summer 2027) – 7th PQC Standardization Conference",
+    "url": "https://csrc.nist.gov/Events/2027/7th-pqc-standardization-conference",
+    "source": "NIST publication watch list",
+    "summary": "NIST has announced it will host the 7th Post-Quantum Cryptography Standardization Conference on June 9–11, 2027, in Gaithersburg, Maryland, as a hybrid event open to the public. The conference will cover already-published quantum-safe encryption standards (official FIPS standards — think of these as government-approved rulebooks for cryptography), algorithms still being finalized, and candidates in the third round of an extra review process specifically for digital signatures (the math that proves a message or document is authentic). Teams behind those third-round digital signature candidates will be invited to present progress updates.",
+    "why_it_matters": "This conference signals that NIST's work on quantum-safe cryptography is ongoing — some algorithms are already standardized, but the search for additional strong digital signature options continues, meaning organizations planning their migration to quantum-safe systems should expect more approved tools to emerge in the coming years.",
+    "links": [
+      {
+        "label": "2027",
+        "url": "https://csrc.nist.gov/events/2027"
+      },
+      {
+        "label": "Call for Papers",
+        "url": "https://csrc.nist.gov/csrc/media/events/shared/call_for_papers-7th-pqc-2027.pdf"
+      },
+      {
+        "label": "Post-Quantum Cryptography",
+        "url": "https://csrc.nist.gov/Projects/post-quantum-cryptography"
+      }
+    ],
+    "first_seen": "2026-12-15",
+    "kind": "watch"
   }
 ]
