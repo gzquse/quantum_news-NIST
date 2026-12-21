@@ -1,6 +1,6 @@
 # NIST Post-Quantum Cryptography – History Map
 
-_Auto-updated weekly. Last refresh: Dec 15, 2026. Every entry links to the original NIST page and document._
+_Auto-updated weekly. Last refresh: Dec 21, 2026. Every entry links to the original NIST page and document._
 
 ## Why this matters (the problem NIST set out to solve)
 
@@ -8,34 +8,7 @@ Today's internet security (RSA, elliptic-curve crypto) relies on math problems t
 
 ## What changed this week
 
-### Mar 1, 2027 – Now live: 7th PQC Standardization Conference (planned spring/summer 2027) – 7th PQC Standardization Conference
-
-NIST has announced it will host the 7th Post-Quantum Cryptography Standardization Conference on June 9–11, 2027, in Gaithersburg, Maryland, as a hybrid event open to the public. The conference will cover already-published quantum-safe encryption standards (official FIPS standards — think of these as government-approved rulebooks for cryptography), algorithms still being finalized, and candidates in the third round of an extra review process specifically for digital signatures (the math that proves a message or document is authentic). Teams behind those third-round digital signature candidates will be invited to present progress updates.
-
-**Why it matters:** This conference signals that NIST's work on quantum-safe cryptography is ongoing — some algorithms are already standardized, but the search for additional strong digital signature options continues, meaning organizations planning their migration to quantum-safe systems should expect more approved tools to emerge in the coming years.
-
-- Original: <https://csrc.nist.gov/Events/2027/7th-pqc-standardization-conference>
-- 2027: <https://csrc.nist.gov/events/2027>
-- Call for Papers: <https://csrc.nist.gov/csrc/media/events/shared/call_for_papers-7th-pqc-2027.pdf>
-- Post-Quantum Cryptography: <https://csrc.nist.gov/Projects/post-quantum-cryptography>
-
-### Dec 15, 2026 – NIST updated its page: PQC project home page
-
-The only change was updating the 'last updated' date on the PQC project home page from December 4, 2026 to December 14, 2026.
-
-- Original: <https://csrc.nist.gov/projects/post-quantum-cryptography>
-
-### Dec 15, 2026 – NIST updated its page: Selected algorithms (FIPS status table)
-
-The only change was updating the 'last updated' date on the page from December 04, 2026 to December 14, 2026.
-
-- Original: <https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization/selected-algorithms>
-
-### Dec 15, 2026 – NIST updated its page: PQC workshops & timeline
-
-The 'last updated' date on the PQC Workshops & Timeline page changed from December 4, 2026 to December 14, 2026.
-
-- Original: <https://csrc.nist.gov/Projects/post-quantum-cryptography/workshops-and-timeline>
+No new NIST PQC announcements this week. Most recent item on record: **Now live: 7th PQC Standardization Conference (planned spring/summer 2027) – 7th PQC Standardization Conference** (Mar 1, 2027).
 
 ## Where things stand right now
 
