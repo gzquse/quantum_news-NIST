@@ -1,6 +1,6 @@
 # NIST Post-Quantum Cryptography – History Map
 
-_Auto-updated weekly. Last refresh: Dec 21, 2026. Every entry links to the original NIST page and document._
+_Auto-updated weekly. Last refresh: Dec 28, 2026. Every entry links to the original NIST page and document._
 
 ## Why this matters (the problem NIST set out to solve)
 
